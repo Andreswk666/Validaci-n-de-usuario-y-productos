@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <h2>Ingreso al Sistema</h2> 
+
+ 
+
+    <label>Usuario:</label><br> 
+
+    <input type="text" id="usuario"><br><br> 
+
+ 
+
+    <label>Contraseña:</label><br> 
+
+    <input type="password" id="password"><br><br> 
+
+ 
+
+    <button id="btnLogin">Ingresar</button> 
+
+ 
+
+    <div id="resultado"> 
+
+        <p>Ingrese sus credenciales para continuar.</p> 
+
+    </div> 
+
+ 
+
+    <hr> 
+
+ 
+
+    //SECCIÓN OCULTA HASTA INICIAR SESIÓN//
+
+    <div id="productos" style="display: none;"> 
+
+        <h2>Registro de Productos</h2>  
+
+        <label>Nombre del producto:</label><br> 
+
+        <input type="text" id="producto"><br><br> 
+
+
+        <label>Cantidad:</label><br> 
+
+        <input type="number" id="cantidad"><br><br> 
+
+
+        <button id="btnAgregar">Agregar producto</button> 
+
+        <h3>Lista de productos</h3> 
+
+        <ul id="listaProductos"></ul>
+
+
+        <script src="script.js"></script>
+</body>
+</html>
